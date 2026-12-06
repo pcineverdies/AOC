@@ -54,6 +54,9 @@ class Coordinate:
     def __add__(self, c: Coordinate) -> Coordinate:
         return Coordinate(self.i + c.i, self.j + c.j)
 
+    def __sub__(self, c: Coordinate) -> Coordinate:
+        return Coordinate(self.i - c.i, self.j - c.j)
+
     def __repr__(self) -> str:
         return f"({self.i}, {self.j})"
 
