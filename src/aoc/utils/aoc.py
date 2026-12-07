@@ -33,6 +33,9 @@ class Coordinate:
         self.i = i
         self.j = j
 
+    def to_tuple(self) -> tuple[int, int]:
+        return (self.i, self.j)
+
     def __eq__(self, other: object) -> bool:
         if not isinstance(other, Coordinate):
             return NotImplemented
@@ -58,7 +61,7 @@ class Coordinate:
         return Coordinate(self.i - c.i, self.j - c.j)
 
     def __repr__(self) -> str:
-        return f"({self.i}, {self.j})"
+        return f"({self.i},{self.j})"
 
     def __hash__(self) -> int:
         return hash((self.i, self.j))
